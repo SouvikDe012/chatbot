@@ -63,8 +63,9 @@ function getBotReply(message) {
   "help": "You can ask me about HTML, CSS, or JavaScript!",
   "bye": "Goodbye! Come back soon 👋",
   "thanks": "You're most welcome! Have a nice day!😊"
-  ""
+ 
   };
   return responses[message] || "Sorry, I didn't get that 🤖";
 }
+
 
